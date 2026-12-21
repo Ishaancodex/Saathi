@@ -1,0 +1,8 @@
+{
+  "hours": [
+    { "day": "Monday – Friday", "open": "10:00 AM", "close": "7:00 PM" },
+    { "day": "Saturday", "open": "10:00 AM", "close": "5:00 PM" },
+    { "day": "Sunday", "closed": true }
+  ],
+  "callNumber": "+918088611229"
+}

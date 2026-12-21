@@ -1,0 +1,50 @@
+{
+  "_note": "Deep links are placeholders (anacity:// scheme is illustrative). Needs real Anacity screen names/URI scheme from engineering before ship — see plan's open flags.",
+  "intents": {
+    "facility-booking": {
+      "keywords": ["facility", "book a slot", "booking", "slot", "amenity", "gym", "swimming", "pool", "meeting room", "hall", "reserve", "reservation"],
+      "message": "I'm here to help you with your booking! Just head over to the amenity listing page from quick actions to make your reservation.",
+      "deepLink": "anacity://facilities"
+    },
+    "vehicle-management": {
+      "keywords": ["vehicle", "my car", "parking sticker", "parking lot"],
+      "message": "You can add or manage your vehicle from the My Unit section. Just head over to My Unit > Vehicles to get started.",
+      "deepLink": "anacity://my-unit/vehicles"
+    },
+    "service-request": {
+      "keywords": ["service request", "complaint", "helpdesk", "repair", "maintenance issue"],
+      "message": "I can point you to the right place for that! Head over to Helpdesk > Service Desk to raise or track a service request.",
+      "deepLink": "anacity://helpdesk/service-desk"
+    },
+    "request-desk-noc": {
+      "keywords": ["noc", "request desk", "access card", "certificate"],
+      "message": "For that, head over to Helpdesk > Request Desk to submit your request and track its approval.",
+      "deepLink": "anacity://helpdesk/request-desk"
+    },
+    "payments": {
+      "keywords": ["pay my dues", "make a payment", "payment", "dues", "bill", "invoice"],
+      "message": "You can take care of that from Bills & Payments — head over there to view dues and pay online.",
+      "deepLink": "anacity://bills"
+    },
+    "guest-preapproval": {
+      "keywords": ["guest", "visitor", "gate pass", "pre-approve", "invite"],
+      "message": "I can point you in the right direction! Head over to Gate > Guest to pre-approve a visitor and generate a gate pass.",
+      "deepLink": "anacity://gate/guest"
+    },
+    "move-in-out": {
+      "keywords": ["move in", "move-in", "move out", "move-out"],
+      "message": "For that, head over to My Unit and use the Move In / Move Out option to submit your request.",
+      "deepLink": "anacity://my-unit/move"
+    },
+    "member-management": {
+      "keywords": ["add a member", "add member"],
+      "message": "You can do that from My Unit > Members — head over there to add a member to your unit.",
+      "deepLink": "anacity://my-unit/members"
+    },
+    "holiday-homes": {
+      "keywords": ["holiday home", "short stay", "extend stay", "guest checkout"],
+      "message": "For Holiday Homes guest management, head over to My Units in the Holiday Homes section of the app.",
+      "deepLink": "anacity://holiday-homes"
+    }
+  }
+}

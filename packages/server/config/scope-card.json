@@ -1,0 +1,12 @@
+{
+  "intro": "Here's how I can assist you:",
+  "bullets": {
+    "community": "Community Details: Get information about amenities, operating hours, the committee, and the contact directory.",
+    "guidelines": "Society Guidelines: Learn about pet policies, community rules, and move-in/out procedures.",
+    "faqs": "FAQs: Find answers regarding the gate pass process, community corner, visitor policies, and general how-to questions.",
+    "unitLevel": "Unit-Level Questions: Access details about owners/tenants and specific unit information.",
+    "fallback": "Fallback Support: If the bot can't assist, it will guide you on how to reach a human representative."
+  },
+  "visibleBullets": ["faqs", "fallback"],
+  "_note": "v1.0 only implements FAQs + Fallback (roadmap Phase 1 scope, per helpguide.md as the sole live data source). 'community', 'guidelines', and 'unitLevel' bullets are defined here for when those data sources exist, but are excluded from visibleBullets today to avoid over-promising capability the bot doesn't have yet (roadmap guardrail: 'don't create false expectations')."
+}

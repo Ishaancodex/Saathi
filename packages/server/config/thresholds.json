@@ -1,0 +1,6 @@
+{
+  "highConfidence": 0.72,
+  "mediumConfidence": 0.5,
+  "lowConfidenceFloor": 0.4,
+  "_note": "Calibrated against real all-MiniLM-L6-v2 cosine scores measured on the actual helpguide.md corpus (packages/kb-pipeline spot-check, 104 entries): exact-text match ~1.0, close synonym paraphrase (e.g. 'pre-approve a visitor' vs KB's 'pre-approve a guest') ~0.75, typo'd query (e.g. 'how i add a vehcile') ~0.57, unrelated or short-imperative queries ~0.29-0.35. mediumConfidence now gates only the pre-submit /suggest ('did you mean?') live chip. lowConfidenceFloor gates the post-submit 'closest_answer' scenario (best-effort answer instead of a generic out-of-scope message) — set above the measured unrelated-query cluster (~0.29-0.35) so truly unrelated queries still fall through to out_of_scope/fallback. These are starting points, not final — re-validate against real production query logs post-launch and adjust."
+}

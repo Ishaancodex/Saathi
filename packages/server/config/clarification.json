@@ -1,0 +1,6 @@
+{
+  "scoreFloor": 0.3,
+  "scoreDelta": 0.08,
+  "maxOptions": 3,
+  "_note": "Starting points, not final — re-validate against real production query logs post-launch, same caveat as thresholds.json. scoreFloor alone deliberately overlaps the measured unrelated-query cluster (~0.29-0.35, see thresholds.json) — the scoreDelta closeness requirement (at least one other candidate within this margin of the top score) is the real safeguard against misfiring on genuinely unrelated chit-chat, since a single low-confidence guess isn't enough on its own to trigger clarification."
+}

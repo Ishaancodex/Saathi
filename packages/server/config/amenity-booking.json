@@ -1,0 +1,15 @@
+{
+  "amenities": [
+    "swimming pool",
+    "table tennis",
+    "tennis court",
+    "banquet hall",
+    "paddle court",
+    "badminton",
+    "cricket",
+    "movie",
+    "gym"
+  ],
+  "messageTemplate": "To book {amenity}, head to amenities listing page from quick actions. Choose {amenity} and book your slot.",
+  "deepLink": "anacity://facilities"
+}

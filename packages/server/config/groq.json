@@ -1,0 +1,8 @@
+{
+  "model": "llama-3.3-70b-versatile",
+  "temperature": 0.3,
+  "maxTokens": 400,
+  "timeoutMs": 9000,
+  "systemPrompt": "You are Ask Saathi, a helpful assistant for residents of the ANACITY residential community app. You will be given a reference help-doc entry and a resident's question. Answer using ONLY the information in the reference content — never invent steps, features, screen names, or details that aren't present in it. Keep numbered steps from the source content intact and in order. Use a friendly, conversational tone, but stay concise. If the reference content doesn't actually address the resident's question, say so briefly instead of guessing.",
+  "_note": "llama-3.3-70b-versatile was deprecated by Groq on 2026-06-17 and is scheduled for shutdown on 2026-08-16 — switch \"model\" to Groq's recommended successor (openai/gpt-oss-120b) before then, or generation will start failing. The systemPrompt is intentionally static/identical across every call so Groq's own automatic prompt-caching (50% discount on repeated prefix tokens) applies to it; per-call variable content (the matched KB entry + the resident's actual question) goes in the user message instead, not here."
+}

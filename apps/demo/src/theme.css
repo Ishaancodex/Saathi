@@ -1,0 +1,58 @@
+/*
+ * Stand-in for the Anacity host app's ELF theme — defines the same custom
+ * properties the plugin consumes, per client/theme. Proves no hardcoded
+ * colors leak through: switching data-theme should restyle the whole panel.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap');
+:root,
+[data-theme='light'] {
+  --bg-bg-card: #ebebeb;
+  --card: #e2dddb;
+  --radius-card: 12px;
+  --font-size-2: 14px;
+  --disabled: #9da7ae;
+  --tertiary: #6f7a80;
+  --default: #111111;
+  --on-brand: #ffffff;
+  --btn-btn-secondry: #f5ded5;
+  --bg-bg-disabled: #f5f5f5;
+  --bg-bg-error: #ffecec;
+  --bg-bg-screen: #e4e4e4;
+  --error: #d92d2d;
+  --btn-btn-success: #19b27a;
+  --bg-active: #dfdad8;
+  --brand: #ee561f;
+  --secondary: #31383c;
+  color-scheme: light;
+  background: #fafafa;
+  color: #111111;
+}
+
+[data-theme='dark'] {
+  --bg-bg-card: #2a2a2e;
+  --card: #3a3a40;
+  --radius-card: 16px;
+  --font-size-2: 14px;
+  --disabled: #8a8f98;
+  --tertiary: #a5abb5;
+  --default: #f2f2f2;
+  --on-brand: #111111;
+  --btn-btn-secondry: #5a4038;
+  --bg-bg-disabled: #1c1c1f;
+  --bg-bg-error: #3a2020;
+  --bg-bg-screen: #17171a;
+  --error: #ff6b6b;
+  --btn-btn-success: #22c98d;
+  --bg-active: #2c2724;
+  --brand: #ff6a3d;
+  --secondary: #c7ccd1;
+  color-scheme: dark;
+  background: #121214;
+  color: #f2f2f2;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  min-height: 100vh;
+}

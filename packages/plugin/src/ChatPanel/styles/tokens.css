@@ -1,0 +1,66 @@
+/**
+ * ELF design tokens consumed by Ask Saathi components.
+ *
+ * These are NOT defined here for the host app — the host's existing ELF
+ * theme is expected to already provide these CSS custom properties on
+ * [data-theme], so the plugin auto-inherits per-client theming with zero
+ * bespoke styling. Every var() usage below includes a fallback value (taken
+ * from the Figma reference) purely so the plugin still renders sensibly in
+ * isolation (e.g. this repo's demo harness) before a host theme is wired up.
+ *
+ * Tokens used:
+ *   --bg-bg-card       #ebebeb  (assistant message / card background)
+ *   --card             #e2dddb  (card border)
+ *   --radius-card       12px    (card corner radius)
+ *   --font-size-2       14px    (body text size)
+ *   --disabled          #9da7ae (placeholder / disabled text)
+ *   --tertiary          #6f7a80 (secondary label text, e.g. "Did you mean?")
+ *   --default           #000000 (primary text)
+ *   --on-brand          #ffffff (text on brand-colored surfaces)
+ *   --btn-btn-secondry  #f5ded5 (secondary button surface)
+ *   --bg-bg-disabled    #f5f5f5 (input bar background)
+ *   --bg-bg-error       #ffecec (error/badge background)
+ *   --bg-bg-screen      #e4e4e4 (overall panel/screen background, distinct from card bg)
+ *   --error             #d92d2d ("Sunday: Closed" text, etc.)
+ *   --btn-btn-success    #19b27a (Call Now icon badge)
+ *   --card-shadow: 4px 4px 20px rgba(174,105,85,0.16)
+ *
+ * Typefaces: the ELF body font is Manrope (--body: 'Manrope:Medium'), and
+ * the "Ask Saathi" header title specifically uses Playfair Display (a serif
+ * display face) per the Figma reference — these are two distinct fonts, not
+ * a single family. The host app is expected to already load both as part of
+ * its own ELF theme; these @imports are a fallback so the plugin still
+ * renders in the correct typefaces standalone (e.g. this repo's demo
+ * harness) — safe to remove once integrated into a host that provides them.
+ */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400&display=swap');
+
+.ask-saathi-root {
+  --as-font-family: 'Manrope', system-ui, sans-serif;
+  --as-font-family-display: 'Playfair Display', serif;
+  --as-bg-card: var(--bg-bg-card, #ebebeb);
+  --as-bg-screen: var(--bg-bg-screen, #e4e4e4);
+  --as-card-border: var(--card, #e2dddb);
+  --as-radius-card: var(--radius-card, 12px);
+  --as-font-size-body: var(--font-size-2, 14px);
+  --as-disabled: var(--disabled, #9da7ae);
+  --as-tertiary: var(--tertiary, #6f7a80);
+  --as-default: var(--default, #000000);
+  --as-on-brand: var(--on-brand, #ffffff);
+  --as-btn-secondary: var(--btn-btn-secondry, #f5ded5);
+  --as-bg-disabled: var(--bg-bg-disabled, #f5f5f5);
+  --as-bg-error: var(--bg-bg-error, #ffecec);
+  --as-card-shadow: 4px 4px 20px rgba(174, 105, 85, 0.16);
+  --as-positive: #19b27a;
+  --as-negative: var(--error, #d92d2d);
+  --as-btn-success: var(--btn-btn-success, #19b27a);
+
+  font-family: var(--as-font-family);
+  color: var(--as-default);
+  font-size: var(--as-font-size-body);
+}
+
+.ask-saathi-root * {
+  font-family: inherit;
+  box-sizing: border-box;
+}
